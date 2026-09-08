@@ -1,0 +1,120 @@
+/* Seleciona todos os elementos do html  */
+*{
+    /* Zerar os espaçamentos dos elementos */
+    margin: 0;
+    padding: 0;
+    /* Considera a borda ao definir largura e altura */
+    box-sizing: border-box;
+}
+
+body{
+    /* Define uma família padrão de fonte  */
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    /* Define o tamanho padrão da fonte  */
+    font-size: 16px;
+    /* Define cor de fonte padrão  */
+    color: #333;
+    /* Define o alinhamento padrão dos textos  */
+    text-align: center;
+}
+
+
+header{
+    background-color: #002079;
+}
+
+nav ul li{
+    /* Define o alinhamento do menu  */
+    width: 20%;
+    display: inline-block;
+}
+
+a.logo{
+    /* inline-block permite que o elemento
+    tenha altura e largura */
+    display: inline-block;
+    width: 150px;
+}
+
+a.logo>img{
+    width: 100%;
+}
+
+li{
+    list-style-type: none;
+}
+
+a:link,
+a:visited{
+    color: #EBEBEB;
+    text-decoration: none;
+}
+
+.banner{
+    /* Define uma imagem de fundo  */
+    background-image: url(../img/banner.jpg);
+    /* Define a altura do elemento  */
+    height: 300px;
+    /* Define o tamanho da imagem de fundo  */
+    background-size: cover;
+    /* Define a posição do fundo  */
+    background-position: center top;
+}
+
+h1{
+    color: #FFF;
+    /* background-color: rgba(0, 0, 0, .5); */
+    text-shadow: 2px 2px 2px rgb(226, 96, 96);
+    text-shadow: 2px 2px 2px #CDA75E;
+}
+
+
+
+figure{
+    width: 390px;
+    margin: 10px auto;
+}
+
+figure img{
+    width: 100%;
+}
+
+footer{
+    background-color: #002079;
+    padding: 30px 40px;
+}
+
+footer p{
+    color: #e2e2e2;
+}
+
+@media only screen and (max-width: 500px){
+    .galeria figure{
+        width: 45% ;
+        display: inline-block;
+    }
+    nav ul li{
+        /* Define o alinhamento do menu  */
+        width: 50%;
+        display: inline-block;
+    }
+}
+
+@media screen and (min-width: 900px){
+    .galeria figure{
+        width: 30% ;
+        display: inline-block;
+    }
+}
+
+@media screen and (min-width: 1200px) {
+
+    .galeria figure{
+        width: 22% ;
+        /* margin: 5px 0 ; */ 
+        display: inline-block;
+    }
+    .galeria .ultimas{
+        width: 44% ;
+    }
+}
